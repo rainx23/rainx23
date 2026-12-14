@@ -1,10 +1,17 @@
-![Rainx](assets/rainx-cover.svg)
+# Rainx
 
-# 把有用的东西留下来
+我做软件测试，也琢磨怎么把重复的活交给工具。把实际用得上的做法，整理成别人也能复用的东西。
 
-我把能直接拿来用的工具、提示词和有意思的小实验放进 [Rainx Lab](https://github.com/rainx23/rainx-lab)。好用在哪、怎么用、从哪儿来，都写在条目里。
+## 最近做的事
 
-## 从这里开始
+### [Rainx Lab](https://github.com/rainx23/rainx-lab)
 
-- [Astra 100](https://github.com/rainx23/rainx-lab/tree/main/prompts/astra-100) · 100 条可复制的中文提示词，按任务查找。
-- [CSS 鼠标样式](https://github.com/rainx23/cursor) · 一个独立的小素材库。
+把工具、提示词和小实验收进一个公开收藏夹，方便以后找回、继续用。
+
+> **刚整理好：** [Astra 100](https://github.com/rainx23/rainx-lab/tree/main/prompts/astra-100)。100 条可搜索、可复制的中文模板，可以先从「项目怎么接手」或「需求怎么验收」翻起。
+
+## 正在做
+
+- **QA Agent**：把重复的测试工作串起来，从需求拆解到验收。
+- **一杯时差**：记录每日咖啡因摄入，查看咖啡因随时间的变化。
+- **职业进阶**：把技术练习和复盘整理成随时可以回看的记录。
