@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 188" width="960" height="188">
+  <title>Rainx</title>
+  <rect width="960" height="188" rx="14" fill="#20352d"/>
+  <path d="M727 58 791 37l71 27v68l-71-26-64 24z" fill="#3d584b"/>
+  <path d="M741 74 791 57l55 21v72l-55-20-50 18z" fill="#e9e3d5"/>
+  <path d="M791 57v73l55 20V78z" fill="#c9cbb6"/>
+  <circle cx="854" cy="48" r="7" fill="#bd8059"/>
+  <text x="62" y="122" fill="#f5f0e4" font-family="Georgia, 'Times New Roman', serif" font-size="76" letter-spacing="-2">Rainx</text>
+</svg>
